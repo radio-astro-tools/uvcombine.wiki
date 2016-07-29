@@ -1,0 +1,1 @@
+[Stanimirovic 2002](http://esoads.eso.org/abs/2002ASPC..278..375S): A summary of single dish-interferometer combination from the HI perspective.
